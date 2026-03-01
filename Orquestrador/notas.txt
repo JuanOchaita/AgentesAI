@@ -1,0 +1,2 @@
+ajusta temperatura de repeticion de palabras o frases
+poner contexto a AI

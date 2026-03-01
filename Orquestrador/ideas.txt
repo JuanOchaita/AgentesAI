@@ -1,0 +1,27 @@
+Crear un objeto de python que utilize la api de chatgpt (api_key=os.getenv("OPENAI_API_KEY")) y que tenga los siguienter parametros de entrada: 
+
+PromtBase: este es un string que determina el comportamiento del agente AI al ser agregado al input del modelo AI sumado a las preguntas y mensajes proporcionadas por el usuario. 
+
+DataInput: Este es un conjunto de rutas de archivos JSON, la AI solo puede responder las preguntas y consultas de esta base de datos, sino esta disponible NO DEBE INVENTAR DATA. 
+
+OBJETIVO: Este es el objetivo prinsipal del AI, todas las respuestas y preguntas realizadas por la AI estan hechas para completar estos objetivos, SIN MENCIONARLOS AL USUARIO. 
+
+OUTPUT: Cuando el objetivo se cumpla este campo especificara la respuesta de forma estructurada que debe dar la AI. Si el objetivo no se ha cumplido, entonces se manda la respueta original generada por la AI, si el objetivo se cumple debe responder de forma estructurada.
+
+
+def agent():
+
+    Promt = "Eres un especialista"
+
+    pass
+
+def main():
+    PromtBase = None
+    DataInput = None
+    Objetive = None
+    Output = None
+
+    agent(PromtBase, DataInput, Objetive, Output)
+
+if __name__ == "__main__":
+    main()

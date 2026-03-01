@@ -1,0 +1,24 @@
+{
+  "usuario": {
+    "telefono": "+502 20202020",
+    "nombre_usuario": "Josue",
+    "apellido_usuario": "Orchaita",
+    "edad_aproximada": "none"
+  },
+  "perfil_cliente": {
+    "tipo_cliente": "none",
+    "tipo_ingreso": "none",
+    "cuenta_descuento_empleado": "none"
+  },
+  "preferencias_compra": {
+    "presupuesto_aproximado": "none",
+    "condicion_vehiculo": "none",
+    "tipo_vehiculo_preferido": "none"
+  },
+  "cita": {
+    "fecha_preferida": "none",
+    "hora_preferida": "none",
+    "motivo": "none",
+    "vehiculo_interes": "none"
+  }
+}
